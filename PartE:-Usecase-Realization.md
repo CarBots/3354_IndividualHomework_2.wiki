@@ -3,7 +3,7 @@ Sequence diagram for the UC2.
 ![image](https://github.com/user-attachments/assets/11b8f6ef-f6ef-49c3-b14a-d7d0622f1667)
 
 
-###Use of GRASP in the Design for UC2: Control Spaceship:
+Use of GRASP in the Design for UC2: Control Spaceship:
 
 In the "Control Spaceship" use case, the System is responsible for processing the player's input to control the spaceship’s movement in real-time. Upon initialization of the game, the System sets up the player’s spaceship and assigns it initial coordinates within the game world. According to the GRASP Creator pattern, the System creates and manages the Spaceship object, as it is responsible for controlling game objects and interpreting player actions.
 

@@ -1,4 +1,4 @@
-[Link to UC1](https://github.com/CarBots/3354_IndividualHomework_2/wiki/1.-Refinements-to-HW1) 
+[Link to UC2](https://github.com/CarBots/3354_IndividualHomework_2/wiki/1.-Refinements-to-HW1) 
 *Control Spaceship, the non-trivial steps would be:
 
 Step 2: The system detects the input and initiates the necessary calculations and updates to move the spaceship (including steps 2a and 2b as non-trivial).
